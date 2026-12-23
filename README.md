@@ -19,16 +19,17 @@ Je suis impatient de mettre en pratique mes connaissances sur des projets concre
 
 --------------------
 
-_Hello! I'm currently looking for opportunities after working for 15 months at Crédit Agricole Champagne Bourgogne (apprenticeship for my Application Designer/Developer certification)._
+_Hello! I am currently looking for opportunities after working for 15 months at Crédit Agricole de Champagne Bourgogne, as part of a work-study programme to obtain my Application Designer/Developer qualification._
 
-_My goal is to find a full-stack or front-end developer position that will allow me to put the knowledge I've gained through my studies and professional experience into practice._
+_My goal is to find a position as a functional QA tester, ISTQB Foundation certified, or as a full-stack developer. My developer background is an advantage in testing: I design test cases, I run test campaigns, I document defects, and I automate tests with Playwright._
 
-_I have skills in React and Next.js for designing responsive, high-performance, and maintainable interfaces. On the backend side, I've already developed REST and GraphQL APIs, worked with ORMs like TypeORM and Prisma, and DBMSs such as PostgreSQL. I've also gained experience with DevOps on projects where I implemented unit/integration tests and participated in the development of CI/CD pipelines._
+_I have skills in React and Next.js to build responsive, fast and maintainable interfaces. On the backend side, I have developed REST and GraphQL APIs, and I have worked with ORMs such as TypeORM and Prisma, and with databases such as PostgreSQL. I also have experience with DevOps practices: I set up unit and integration tests and I took part in building CI/CD pipelines._
 
-_I am currently developing KITOYA, a mobile app for football jersey collectors, scheduled for release on the App Store and Google Play Store.
-The project's tech stack includes React Native (Expo), NestJS, PostgreSQL (Prisma), Docker, Nginx, Cloudflare R2, and RevenueCat for subscriptions, with a staging environment separate from production hosted on a self-managed VPS. _
+_On MyTravelBook, my personal project, I follow a complete quality process: a test plan, 28 test cases designed for the accounts module, a manual test campaign (24 passed, 4 failed), 3 documented defects, traceability in Jira and Xray with a coverage report, and Playwright tests in CI. See the docs/qa folder in the MyTravelBook repository._
 
-_I am eager to apply my knowledge to real-world projects, both individually and as part of a team._
+_I developed KITOYA, a mobile app for football shirt collectors, published on the App Store and Google Play Store. Tech stack: React Native (Expo), NestJS, PostgreSQL (Prisma), Docker, Nginx, Cloudflare R2, and RevenueCat for subscriptions, with a staging environment separate from production on a self-managed VPS._
+
+_I am eager to put my skills into practice on real projects, both individually and as part of a team._
 
 
 ## 🌐 Social:
