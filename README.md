@@ -1,5 +1,5 @@
 
-#About Me:
+# About Me:
 👋 Bonjour !
 Je suis actuellement en recherche d'opportunités après avoir travaillé 15 mois au sein du Crédit Agricole de Champagne Bourgogne (alternance pour préparation du titre Concepteur Développeur d'Application).
 
