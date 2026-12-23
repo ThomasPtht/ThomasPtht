@@ -25,11 +25,12 @@ _My goal is to find a position as a functional QA tester, ISTQB Foundation certi
 
 _I have skills in React and Next.js to build responsive, fast and maintainable interfaces. On the backend side, I have developed REST and GraphQL APIs, and I have worked with ORMs such as TypeORM and Prisma, and with databases such as PostgreSQL. I also have experience with DevOps practices: I set up unit and integration tests and I took part in building CI/CD pipelines._
 
-_On MyTravelBook, my personal project, I follow a complete quality process: a test plan, 28 test cases designed for the accounts module, a manual test campaign (24 passed, 4 failed), 3 documented defects, traceability in Jira and Xray with a coverage report, and Playwright tests in CI. See the docs/qa folder in the MyTravelBook repository._
+_On MyTravelBook, my personal project, I follow a complete quality process: a test plan, 28 test cases designed for the accounts module, a manual test campaign (24 passed, 4 failed), 3 documented defects, traceability in Jira and Xray with a coverage report, and Playwright tests in CI. See the [docs/qa folder in the MyTravelBook repository](https://github.com/ThomasPtht/MyTravelBook/tree/main/docs/qa)._
 
 _I developed KITOYA, a mobile app for football shirt collectors, published on the App Store and Google Play Store. Tech stack: React Native (Expo), NestJS, PostgreSQL (Prisma), Docker, Nginx, Cloudflare R2, and RevenueCat for subscriptions, with a staging environment separate from production on a self-managed VPS._
 
 _I am eager to put my skills into practice on real projects, both individually and as part of a team._
+
 
 
 ## 🌐 Social:
